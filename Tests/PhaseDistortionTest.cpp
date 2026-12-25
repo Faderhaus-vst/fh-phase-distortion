@@ -146,7 +146,7 @@ int main()
         r.check (peak (q) < 1.0e-9f, "Normalize 100 %: Stille bleibt still");
     }
 
-    // Standardwerte: 1 kHz bei -18 dBFS wird nicht lauter (kHs -1,2 dB)
+    // Standardwerte: 1 kHz bei -18 dBFS wird nicht lauter (Referenz -1,2 dB)
     {
         auto x = sine (1000.0, 1.0, sr, juce::Decibels::decibelsToGain (-18.0f));
         make()->process (x, PhaseDistortionDsp::Settings {});
